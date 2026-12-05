@@ -2,7 +2,7 @@
 
 Problem: https://leetcode.com/problems/swap-sex-of-employees/
 
-Solved on: 2026-12-02T17:08:19.000Z
+Solved on: 2026-12-05T17:18:01.000Z
 Language: mysql
 Difficulty: Easy
 Tags: Database
