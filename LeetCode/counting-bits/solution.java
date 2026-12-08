@@ -5,19 +5,17 @@ class Solution {
 
         for(int i = 0 ; i <= n; i++){
 
-            int count = 0;
             int num = i;
-
-
-            while(num > 0){
-                if(num % 2 == 1){
-                    count++;
-                }
-
-                num = num / 2;
+            if(i % 2 == 0){
+                
+                num = result[num / 2];
+            }
+            else{
+                num = result[i / 2] + (num % 2);
             }
 
-            result[i] = count;
+           result[i] =  num;
+        
         }
 
         return result;
