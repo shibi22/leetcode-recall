@@ -2,7 +2,7 @@
 
 Problem: https://leetcode.com/problems/missing-number/
 
-Solved on: 2026-12-09T18:19:16.000Z
+Solved on: 2026-12-10T18:30:49.000Z
 Language: java
 Difficulty: Easy
 Tags: Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting
