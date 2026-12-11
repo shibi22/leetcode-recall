@@ -2,7 +2,7 @@
 
 Problem: https://leetcode.com/problems/roman-to-integer/
 
-Solved on: 2025-05-08T15:54:34.000Z
+Solved on: 2026-12-11T17:11:14.000Z
 Language: java
 Difficulty: Easy
 Tags: Hash Table, Math, String
