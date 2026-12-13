@@ -14,7 +14,7 @@ class Solution {
             int digit = x % 10;
             x = x / 10;
 
-            // Check integer overflow before updating rev
+            // Check integer overflow before updating rev  
             if (rev > Integer.MAX_VALUE / 10 ||
                 (rev == Integer.MAX_VALUE / 10 && digit > 7)) {
                 return false;
