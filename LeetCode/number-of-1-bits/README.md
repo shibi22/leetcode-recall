@@ -2,7 +2,7 @@
 
 Problem: https://leetcode.com/problems/number-of-1-bits/
 
-Solved on: 2026-12-09T17:30:38.000Z
+Solved on: 2026-12-16T18:00:05.000Z
 Language: java
 Difficulty: Easy
 Tags: Divide and Conquer, Bit Manipulation
