@@ -2,7 +2,7 @@
 
 Problem: https://leetcode.com/problems/palindrome-number/
 
-Solved on: 2026-12-13T18:00:04.000Z
+Solved on: 2026-12-14T18:19:24.000Z
 Language: java
 Difficulty: Easy
 Tags: Math
