@@ -2,7 +2,7 @@
 
 Problem: https://leetcode.com/problems/jump-game/
 
-Solved on: 2026-12-24T17:24:35.000Z
+Solved on: 2026-12-24T17:30:30.000Z
 Language: java
 Difficulty: Medium
 Tags: Array, Dynamic Programming, Greedy
