@@ -2,7 +2,7 @@
 
 Problem: https://leetcode.com/problems/first-bad-version/
 
-Solved on: 2026-09-06T09:39:13.000Z
+Solved on: 2027-01-01T17:57:31.000Z
 Language: java
 Difficulty: Easy
 Tags: Binary Search, Interactive
