@@ -2,7 +2,7 @@
 
 Problem: https://leetcode.com/problems/contains-duplicate/
 
-Solved on: 2026-10-25T12:28:29.000Z
+Solved on: 2027-01-02T17:11:27.000Z
 Language: java
 Difficulty: Easy
 Tags: Array, Hash Table, Sorting
