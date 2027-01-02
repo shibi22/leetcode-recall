@@ -2,7 +2,7 @@
 
 Problem: https://leetcode.com/problems/product-of-array-except-self/
 
-Solved on: 2026-08-07T17:25:07.000Z
+Solved on: 2027-01-02T17:26:18.000Z
 Language: java
 Difficulty: Medium
 Tags: Array, Prefix Sum
